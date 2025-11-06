@@ -1,0 +1,42 @@
+[project]
+name = 'Blockchain-Logged-Background-Checks'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Blockchain-Logged-Background-Checks]
+path = 'contracts/Blockchain-Logged-Background-Checks.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.background-check-scoring]
+path = 'contracts/background-check-scoring.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.background-check-audit]
+path = 'contracts/background-check-audit.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.background-check-disputes]
+path = 'contracts/background-check-disputes.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.background-check-delegation]
+path = 'contracts/background-check-delegation.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
